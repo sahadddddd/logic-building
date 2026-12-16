@@ -6,7 +6,7 @@
 # Expected Output:
 # Most frequent word: python
 # Frequency: 3
-a="python is easy and python is powerful and python is popular".split()
+a="python is Python a very good langugage and Python python is nice is ".lower().split()
 freq={}
 frequency=0
 for i in a:
